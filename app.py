@@ -328,9 +328,9 @@ if st.session_state.quiz_questions:
 
         )
 
-        selected_letter = selected_option[0] 
-
-        st.session_state.user_answers[idx] = selected_letter
+        if selected_option is not None:
+            selected_letter = selected_option[0]
+            st.session_state.user_answers[idx] = selected_letter
 
         if idx in st.session_state.user_answers:
 
