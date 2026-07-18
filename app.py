@@ -66,9 +66,9 @@ section[data-testid="stSidebar"] .stMarkdown, section[data-testid="stSidebar"] h
 [data-testid="stWidgetLabel"] {
     color: #1e293b !important;
 }
-div[role="radiogroup"] label {
+div[role="radiogroup"] label, div[role="radiogroup"] label * {
     color: #0f172a !important;
-    font-weight: 500;
+    font-weight: 500 !important;
 }
 
 /* Golden gradient title */
